@@ -1,0 +1,1 @@
+TODO: design and docs for custom inflate handler (ala browser local links)
